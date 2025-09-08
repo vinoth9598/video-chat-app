@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "build":"npm install --prefix stream-b && npm install --prefix stream-f && npm run build --prefix stream-f",
-    "start":"npm run start --prefix stream-b"
+    "build":"npm install --prefix backend && npm install --prefix stream-f && npm run build --prefix stream-f",
+    "start":"npm run start --prefix backend"
   },
   "keywords": [],
   "author": "",
